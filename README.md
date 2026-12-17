@@ -46,7 +46,9 @@ Fork the repo, create a branch (`feature-xyz`), and submit a pull request.
 
 ## License
 
-This project is licensed under the PolyForm Noncommercial License 1.0.0.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.txt).
+
+Third-party assets and libraries remain the property of their respective owners and are subject to their own licenses.
 
 ## Development Team
 - Andrea Ella Toralde — Project Leader & Documentation
