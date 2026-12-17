@@ -29,7 +29,7 @@ ARK streamlines book searching, loan requests, and inventory management through 
 ## Installation
 
 1. Clone the repository:
-   `git clone https://github.com/<your-username>/ARK-Library-Management-System.git`
+   `git clone https://github.com/kennethAurelio/ARK-Library-Management-System.git`
 2. Open the solution in Visual Studio.
 3. Import `ark_db_dump.sql` into MySQL.
 4. Update the database connection settings with your credentials.
